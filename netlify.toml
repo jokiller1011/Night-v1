@@ -1,0 +1,47 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/pages/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/index"
+  to = "/pages/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/apps"
+  to = "/pages/apps.html"
+  status = 200
+
+[[redirects]]
+  from = "/about"
+  to = "/pages/about.html"
+  status = 200
+
+[[redirects]]
+  from = "/extras"
+  to = "/pages/e.html"
+  status = 200
+
+[[redirects]]
+  from = "/edu"
+  to = "/pages/edu.html"
+  status = 200
+
+[[redirects]]
+  from = "/games"
+  to = "/pages/games.html"
+  status = 200
+
+[[redirects]]
+  from = "/s"
+  to = "/pages/settings.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/pages/error.html"
+  status = 404
